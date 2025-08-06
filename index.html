@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pizzería Bohéme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #2e2b27;
+      color: #f4f0e6;
+    }
+    header {
+      background-color: #1f1d1a;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      color: #e0a96d;
+    }
+    nav {
+      background-color: #3a332c;
+      text-align: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #e0a96d;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      border-bottom: 2px solid #e0a96d;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .menu-item {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .menu-item img {
+      width: 200px;
+      border-radius: 10px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #1f1d1a;
+      text-align: center;
+      padding: 20px;
+      color: #a9a18d;
+    }
+    /* Responsive para móviles */
+    @media (max-width: 600px) {
+      .menu-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .menu-item img {
+        width: 100%;
+        max-width: 300px;
+      }
+      nav a {
+        display: inline-block;
+        margin: 10px 8px;
+      }
+    }
+    /* Botón WhatsApp con fuente serif */
+    .whatsapp-button {
+      display: inline-block;
+      background-color: #25D366;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      font-family: 'Georgia', serif;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pizzería Bohéme</h1>
+  </header>
+
+  <nav>
+    <a href="#menu">Carta Principal</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="menu">
+    <h2>Carta Principal</h2>
+
+    <div class="menu-item">
+      <img src="https://pizzeriajulyand.com/wp-content/uploads/2023/01/pizza-campesina.jpg" alt="Pizza Campesina" />
+      <div>
+        <h3>Pizza Campesina</h3>
+        <p>Setas silvestres, jamón serrano, aceite de trufa</p>
+        <strong>11,00 €</strong>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/5802fab5-fdce-468a-a830-43e8001f5a72/Derivates/c00dc34a-e73d-42f0-a86e-e2fd967d33fe.jpg" alt="Pizza Margarita" />
+      <div>
+        <h3>Pizza Margarita</h3>
+        <p>Tomate, mozzarella, albahaca fresca</p>
+        <strong>9,00 €</strong>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://www.carolynscooking.com/wp-content/uploads/2024/02/Pizza-Diavola-7-500x500.jpg" alt="Pizza Diavola" />
+      <div>
+        <h3>Pizza Diavola</h3>
+        <p>Salami picante, tomate, mozzarella</p>
+        <strong>10,50 €</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="gallery">
+      <img src="https://www.pequerecetas.com/wp-content/uploads/2022/10/pizza-romana-fina-y-crujiente.jpg" alt="Pizza Romana" />
+      <img src="https://s1.abcstatics.com/abc/sevilla/media/gurme/2022/11/23/s/pizza-napolitana-kqCI--1248x698@abc.jpg" alt="Pizza Napolitana" />
+      <img src="https://i0.wp.com/laguiadelsibarita.com/wp-content/uploads/2022/03/phillipo_editadas-2063.jpg?resize=683%2C1024&ssl=1" alt="Interior restaurante" />
+      <img src="https://www.pequeocio.com/wp-content/uploads/2019/04/horno-pizza.jpg" alt="Horno de leña" />
+      <img src="https://media.traveler.es/photos/6220b57239fd156874aa2ca7/master/pass/PIC_6055.jpg" alt="Mesa con pizzas" />
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Quieres hacer tu pedido o consultarnos algo? Escríbenos por WhatsApp:</p>
+    <a
+      href="https://api.whatsapp.com/send?phone=34123456789&text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20pizzas."
+      target="_blank"
+      aria-label="Enviar mensaje por WhatsApp a Pizzería Bohéme"
+      class="whatsapp-button"
+      >Enviar mensaje por WhatsApp</a
+    >
+    <p>📍 Calle del Pueblo, nº 12, 12345 Pueblo Encantado</p>
+    <p>📞 Teléfono: +34 123 456 789</p>
+    <p>📧 Email: contacto@boheme.com</p>
+    <p>🕐 Horario: Miércoles a Domingo, 19:00 – 23:30</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pizzería Bohéme - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
